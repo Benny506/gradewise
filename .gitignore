@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+*.joblib
+!model/unical_model.joblib
+
+# Node.js
+app/node_modules/
+app/dist/
+app/.env
+app/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
